@@ -1,0 +1,14 @@
+# Entorno virtual
+pushups_env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Modelos descargados
+*.pt
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
